@@ -1,0 +1,19 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "description": "Gib die Daten ein:",
+                "data": {
+                    "locale": "Sprachregion",
+                    "country": "Land",
+                    "allow_countries": "Zulässige Länder"
+                }
+            }
+        },
+        "error": {
+            "locale_error": "Ungültige Sprachregion",
+            "country_error": "Ungültiges Land",
+            "allow_countries_error": "Ungültige Liste zulässiger Länder"
+        }
+    }
+}
